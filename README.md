@@ -10,11 +10,7 @@ This dataset is available on GEO (GSE96583), however the available counts matrix
 
 Overall scRNA analysis workflow can be viewed **[here](https://hbctraining.github.io/Intro-to-scRNAseq/lessons/14_scRNAseq_workflow.html)**.
 
-Since Harvard's tutorial includes 2 methods of normalization (NormalizedData vs. SCTransform) followed by 2 methods of integration (CCA vs. Harmony), I will organize these methods into 3 paths: 
-
-- Path 1. NormalizedData
-- Path 2A: SCTransform + CCA
-- Path 2B: SCTransform + Harmony
+This workshop prepares you for downstream analyses, such as differential gene expression (DGE) analysis which will be covered in the 2nd notebook.
 
 ### 2/ "DGE-scRNA.pdf" is my organized note from this [Harvard's scRNA analyis tutorial](https://hbctraining.github.io/Pseudobulk-for-scRNAseq/lessons/01_setup_intro_dataset.html)
 
