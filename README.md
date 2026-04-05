@@ -1,3 +1,6 @@
+Requirement for this tutorial: Know how to use RStudio. 
+Recommendation: Go through **[this tutorial](https://github.com/lam-mu-phan/scRNA-Seurat)** first to familarize yourself with the standard scRNA analyis workflow.
+
 ## This Git repo contains 2 notebooks:
 
 ### 1/ "Intro-scRNA.pdf" is my organized note from this [Harvard's scRNA analyis tutorial](https://hbctraining.github.io/Intro-to-scRNAseq/schedule/links-to-lessons.html).
