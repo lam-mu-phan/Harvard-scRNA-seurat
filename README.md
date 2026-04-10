@@ -29,7 +29,9 @@ The mice used in this study were housed in 4 different temperature conditions:
 - cold2: 5 °C for 2 days
 - cold7: 5 °C for 7 days
 
-There are 4 replicates (samples) per condition, except cold2 which has 3 replicates. For this tutorial, we’ll focus on 2 conditions (cold7 and TN) for vascular smooth muscle cell (VSM). The 2 methods of differential gene expression discussed in this tutorial are: FindMarkers and DESeq2. However, **DESeq2 method is better and is recommended**.
+There are 4 replicates (samples) per condition, except cold2 which has 3 replicates. For this tutorial, we’ll focus on 2 conditions (cold7 and TN) for vascular smooth muscle cell (VSM). The 2 methods of **differential gene expression** discussed in this tutorial are: FindMarkers and DESeq2. However, **DESeq2 method is better and is recommended**.
+
+This tutorial also include **differential abundance (DA) analysis**. DA analysis helps us see what cell types are more abundant in what experimental conditions, while also giving us statistical significance for those changes.
 
 For this workshop, we will be working within an RStudio project. Download data and RStudio set up from **[this link](https://www.dropbox.com/scl/fi/c3ggrdttuk3cqovqocy1a/Pseudobulk_workshop.zip?rlkey=nehku3i8mrtkbibe4wvt04n40&st=t8noj7w8&dl=1)**. Unzip the downloaded folder until you see the “Pseudobulk_workshop.Rproj”. Open this Pseudobulk_workshop.Rproj”.
 
